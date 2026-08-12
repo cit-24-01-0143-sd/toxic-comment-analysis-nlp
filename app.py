@@ -26,7 +26,7 @@ BASE_PATH = "/content/toxic_comment_detector"
 svm_model = joblib.load("svm_toxic_model.pkl"
 )
 
-tfidf_vectorizer = joblib.load(tfidf_vectorizer.pkl"
+tfidf_vectorizer = joblib.load("tfidf_vectorizer.pkl"
 )
 
 distilbert_path = f"{BASE_PATH}/distilbert_toxic_final"
