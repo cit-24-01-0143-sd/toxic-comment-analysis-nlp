@@ -29,7 +29,7 @@ svm_model = joblib.load("svm_toxic_model.pkl"
 tfidf_vectorizer = joblib.load("tfidf_vectorizer.pkl"
 )
 
-distilbert_path = f"{BASE_PATH}/distilbert_toxic_final"
+distilbert_path = "distilbert-base-uncased"
 
 tokenizer = AutoTokenizer.from_pretrained(
     distilbert_path
